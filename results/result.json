@@ -1,0 +1,17 @@
+{
+ "name": "wsl_dsrg",
+ "group": "WSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, mIoU above the most-frequent-class reference",
+ "metric": "val mIoU (19 classes)",
+ "value": 0.0752,
+ "chance": 0.0182,
+ "first10_loss": 0.31948,
+ "last10_loss": 0.12289,
+ "gpu_h": 0.011,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 17:18",
+ "notes": "DSRG (Huang et al. 2018): seeds = CAM > 0.6, grown during segmentation training: a pixel adjacent (3x3) to a class region joins it when the network's probability for that present class is > 0.85; CE on the grown regions + 0.5 x boundary-free consistency omitted (Workshop); pseudo masks: 0.859 of pixels labelled, mIoU on them 0.074; 5027 train / 2981 val frames, 1500 steps (first stage); seed 777"
+}
